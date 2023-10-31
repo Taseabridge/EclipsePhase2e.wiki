@@ -7,18 +7,18 @@
 * Use a semicolon to clearly state your intent to terminate a statement.
 
 
-	function f(){
-		return
-		true;
-	}
-	f();
-	// => `undefined`
-
-	function f(){
-		return true;
-	}
-	f();
-	// => true
+    function f(){
+    	return
+    	true;
+    }
+    f();
+    // => `undefined`
+    
+    function f(){
+    	return true;
+    }
+    f();
+    // => true
 
 **References**: [\[Flanagan2020\]](#Flanagan2020)
 
