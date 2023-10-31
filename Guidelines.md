@@ -11,12 +11,12 @@ function f(){
     return
     true;
 }
-f()
+f();
 // => `undefined`
 
 function f(){
     return true;
 }
-f()
+f();
 // => true
 ```
