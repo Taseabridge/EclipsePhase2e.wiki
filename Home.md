@@ -12,4 +12,4 @@
 * Item
 
 ## Links
-* [Guidelines]
+* (Guidelines)
