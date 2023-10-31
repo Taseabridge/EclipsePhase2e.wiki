@@ -12,4 +12,4 @@
 * Item
 
 ## Links
-* [Guidlines](Guidelines.md)
+* [Guidlines](Guidelines)
