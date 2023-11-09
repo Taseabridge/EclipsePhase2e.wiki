@@ -1,6 +1,6 @@
-# JavaScript
+# Foundry
 
-## Foundry
+## Document.update()
 
 ### Update Array
 
@@ -9,6 +9,9 @@ As with everything, only calling `Document.update()` makes real changes. With Ar
 await item.update({ "system.skill.categories": [...item.system.skill.categories, "know"] });
 ```
 creating a new Array from the old values, plus the new value/s.
+
+
+# JavaScript
 
 ## Language
 
