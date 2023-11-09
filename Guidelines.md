@@ -1,7 +1,14 @@
-# TypeScript
-
-
 # JavaScript
+
+## Foundry
+
+### Update Array
+
+As with everything, only calling `Document.update()` makes real changes. With Array fields additionally, one cannot just call it with the array after push, either a new Array needs to be constructed explicitly, or the following syntax does it inline:
+```js
+await item.update({ "system.skill.categories": [...item.system.skill.categories, "know"] });
+```
+creating a new Array from the old values, plus the new value/s.
 
 ## Language
 
