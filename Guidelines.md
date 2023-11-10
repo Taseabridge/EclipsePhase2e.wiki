@@ -15,6 +15,10 @@ creating a new Array from the old values, plus the new value/s. You cannot push 
 
 ## Language
 
+### null values
+
+Data not defined, not present, association not set, ... should be `null` (preferably), or `undefined`, not `""`, `0` or `-1`, and also not `NaN`. This might not yet be so with the very first draft `DataModel` instances. If so that needs to change.
+
 ### Semicolon
 
 * Use a semicolon to clearly state your intent to terminate a statement.
