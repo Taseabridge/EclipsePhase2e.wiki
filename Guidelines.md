@@ -8,7 +8,7 @@ As with everything, only calling `Document.update()` makes real changes. With Ar
 ```js
 await item.update({ "system.skill.categories": [...item.system.skill.categories, "know"] });
 ```
-creating a new Array from the old values, plus the new value/s.
+creating a new Array from the old values, plus the new value/s. You cannot push to the existing Array, and call `.update()` with it, as (claimed in discord) the mixin code will see it as the same Array and skip updating it.
 
 
 # JavaScript
